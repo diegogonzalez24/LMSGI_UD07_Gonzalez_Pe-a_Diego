@@ -1,1 +1,1 @@
-# LMSGI_UD07_Gonzalez_Pe-a_Diego
+# LMSGI_UD07_Gonzalez_Penha_Diego
